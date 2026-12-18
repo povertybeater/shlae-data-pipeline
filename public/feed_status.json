@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-17T11:38:04.324460-05:00",
+  "updated_at": "2026-12-18T11:16:14.987973-05:00",
   "window_days": 30,
-  "record_count": 2582,
-  "source_record_count": 2893,
-  "excluded_or_duplicate_count": 311,
+  "record_count": 2576,
+  "source_record_count": 2891,
+  "excluded_or_duplicate_count": 315,
   "contact_quality_counts": {
-    "unverified": 2580,
+    "unverified": 2573,
     "business_matched": 0,
-    "contact_checked": 2
+    "contact_checked": 3
   },
   "private_feed_encrypted": true,
   "official_source_contact_checks": {
@@ -17,5 +17,5 @@
     "mailbox_delivery_tests": 0,
     "phone_call_tests": 0
   },
-  "purchase_ready_count": 2
+  "purchase_ready_count": 3
 }
