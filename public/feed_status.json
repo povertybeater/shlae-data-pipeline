@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-22T12:34:48.054877-05:00",
+  "updated_at": "2026-12-23T12:21:57.099691-05:00",
   "window_days": 30,
   "record_count": 2629,
-  "source_record_count": 2979,
-  "excluded_or_duplicate_count": 350,
+  "source_record_count": 2977,
+  "excluded_or_duplicate_count": 348,
   "contact_quality_counts": {
-    "unverified": 2629,
+    "unverified": 2627,
     "business_matched": 0,
-    "contact_checked": 0
+    "contact_checked": 2
   },
   "private_feed_encrypted": true,
   "official_source_contact_checks": {
     "approved_businesses": 1,
-    "published_contacts_checked": 0,
-    "source_checks_failed": 1,
+    "published_contacts_checked": 1,
+    "source_checks_failed": 0,
     "mailbox_delivery_tests": 0,
     "phone_call_tests": 0
   },
-  "purchase_ready_count": 0
+  "purchase_ready_count": 2
 }
