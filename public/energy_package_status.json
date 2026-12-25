@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T12:17:19.211960-05:00",
+  "updated_at": "2026-12-25T12:15:13.957959-05:00",
   "packages": [
     {
       "package": "battery-storage",
@@ -27,6 +27,6 @@
       "new_or_changed_count": 0
     }
   ],
-  "review_count": 216,
+  "review_count": 222,
   "encrypted_bundle_available": true
 }
