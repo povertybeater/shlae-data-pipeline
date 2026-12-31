@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-30T17:21:41.913422-05:00",
+  "updated_at": "2026-12-31T12:55:29.904167-05:00",
   "window_days": 30,
-  "record_count": 2516,
-  "source_record_count": 2851,
-  "excluded_or_duplicate_count": 335,
+  "record_count": 2551,
+  "source_record_count": 2879,
+  "excluded_or_duplicate_count": 328,
   "contact_quality_counts": {
-    "unverified": 2514,
+    "unverified": 2549,
     "business_matched": 0,
     "contact_checked": 2
   },
